@@ -1,0 +1,12 @@
+{
+  "name": "com.modeusis.simplesetuptool",
+  "displayName": "SimpleSetupTool",
+  "version": "0.1.0",
+  "unity": "2022.1",
+  "description": "A small package to create base project folder structure and import essential packages.\n\nPackage main idea: \n\u25aa Create base folder structure\n\u25aa Import base packages UniTask, Addressables, NuGetForUnity\n\u25aa Speed ups project setup by replacing manual installation\n\nPackage will update with more templates for different situations",
+  "author": {
+    "name": "Modeusis",
+    "url": "https://github.com/Modeusis",
+    "email": "aliaks.khodan@proton.me"
+  }
+}

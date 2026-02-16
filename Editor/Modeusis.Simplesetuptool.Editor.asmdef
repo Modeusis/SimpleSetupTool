@@ -1,0 +1,10 @@
+{
+    "name": "Modeusis.Simplesetuptool.Editor",
+    "references": [
+      "Modeusis.Simplesetuptool"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
