@@ -13,15 +13,26 @@ namespace Editor
 {
     public static class ProjectSetup
     {
-        [MenuItem("Tools/Setup/Import Base Packages")]
+        [MenuItem("Tools/Setup/Import Essential Packages")]
         private static void InstallBasePackages()
         {
             Packages.InstallPackages(new[]
             {
                 "com.unity.addressables",
+                "com.unity.cinemachine",
                 "git+https://github.com/Cysharp/UniTask.git?path=src/UniTask/Assets/Plugins/UniTask",
-                "git+https://github.com/GlitchEnzo/NuGetForUnity.git?path=/src/NuGetForUnity",
             });
+        }
+        
+        [MenuItem("Tools/Setup/Import Essential Assets")]
+        private static void InstallBaseAssets()
+        {
+            Assets.ImportAsset("PrimeTween High-Performance Animations and Sequences.unitypackage", "Kyrylo Kuzyk/Editor ExtensionsAnimation");
+            Assets.ImportAsset("Selection History.unitypackage", "Staggart Creations/Editor ExtensionsUtilities");
+            Assets.ImportAsset("Audio Preview Tool.unitypackage", "Warped Imagination/Editor ExtensionsAudio");
+            Assets.ImportAsset("Better Hierarchy.unitypackage", "Toaster Head/Editor ExtensionsUtilities");
+            
+            Debug.Log("Asset installation requests sent. Check console for errors if files were not found.");
         }
 
         [MenuItem("Tools/Setup/Create Base folders")]
